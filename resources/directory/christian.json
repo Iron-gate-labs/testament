@@ -1,0 +1,1197 @@
+{
+ "version": 1,
+ "entries": [
+  {
+   "id": "crosswire-raw",
+   "name": "CrossWire raw",
+   "protocol": "FTP",
+   "host": "ftp.crosswire.org",
+   "port": 21,
+   "target": "/pub/sword/raw/",
+   "status": "No externally verified service",
+   "source": "https://wiki.crosswire.org/Official_and_Affiliated_Module_Repositories",
+   "notes": "Review each module license. SWORD importer unavailable. FTP is unencrypted.",
+   "language": "",
+   "review": "2026-11-29"
+  },
+  {
+   "id": "crosswire-betaraw",
+   "name": "CrossWire betaraw",
+   "protocol": "FTP",
+   "host": "ftp.crosswire.org",
+   "port": 21,
+   "target": "/pub/sword/betaraw/",
+   "status": "No externally verified service",
+   "source": "https://wiki.crosswire.org/Official_and_Affiliated_Module_Repositories",
+   "notes": "Review each module license. SWORD importer unavailable. FTP is unencrypted.",
+   "language": "",
+   "review": "2026-11-29"
+  },
+  {
+   "id": "crosswire-atticraw",
+   "name": "CrossWire atticraw",
+   "protocol": "FTP",
+   "host": "ftp.crosswire.org",
+   "port": 21,
+   "target": "/pub/sword/atticraw/",
+   "status": "No externally verified service",
+   "source": "https://wiki.crosswire.org/Official_and_Affiliated_Module_Repositories",
+   "notes": "Review each module license. SWORD importer unavailable. FTP is unencrypted.",
+   "language": "",
+   "review": "2026-11-29"
+  },
+  {
+   "id": "crosswire-wyclifferaw",
+   "name": "CrossWire wyclifferaw",
+   "protocol": "FTP",
+   "host": "ftp.crosswire.org",
+   "port": 21,
+   "target": "/pub/sword/wyclifferaw/",
+   "status": "No externally verified service",
+   "source": "https://wiki.crosswire.org/Official_and_Affiliated_Module_Repositories",
+   "notes": "Review each module license. SWORD importer unavailable. FTP is unencrypted.",
+   "language": "",
+   "review": "2026-11-29"
+  },
+  {
+   "id": "crosswire-experimentalraw",
+   "name": "CrossWire experimentalraw",
+   "protocol": "FTP",
+   "host": "ftp.crosswire.org",
+   "port": 21,
+   "target": "/pub/sword/experimentalraw/",
+   "status": "No externally verified service",
+   "source": "https://wiki.crosswire.org/Official_and_Affiliated_Module_Repositories",
+   "notes": "Review each module license. SWORD importer unavailable. FTP is unencrypted.",
+   "language": "",
+   "review": "2026-11-29"
+  },
+  {
+   "id": "crosswire-lockmanraw",
+   "name": "CrossWire lockmanraw",
+   "protocol": "FTP",
+   "host": "ftp.crosswire.org",
+   "port": 21,
+   "target": "/pub/sword/lockmanraw/",
+   "status": "No externally verified service",
+   "source": "https://wiki.crosswire.org/Official_and_Affiliated_Module_Repositories",
+   "notes": "Review each module license. SWORD importer unavailable. FTP is unencrypted.",
+   "language": "",
+   "review": "2026-11-29"
+  },
+  {
+   "id": "ftp-bible-org",
+   "name": "bible.org repository",
+   "protocol": "FTP",
+   "host": "ftp.bible.org",
+   "port": 0,
+   "target": "/sword",
+   "status": "Unverified candidate",
+   "source": "",
+   "notes": "Endpoint and path unverified. SWORD importer unavailable.",
+   "language": "",
+   "review": ""
+  },
+  {
+   "id": "ftp-ebible-org",
+   "name": "ebible.org repository",
+   "protocol": "FTP",
+   "host": "ftp.ebible.org",
+   "port": 0,
+   "target": "/pub/sword",
+   "status": "Unverified candidate",
+   "source": "",
+   "notes": "Endpoint and path unverified. SWORD importer unavailable.",
+   "language": "",
+   "review": ""
+  },
+  {
+   "id": "ftp-stepbible-org",
+   "name": "stepbible.org repository",
+   "protocol": "FTP",
+   "host": "ftp.stepbible.org",
+   "port": 0,
+   "target": "/pub/sword",
+   "status": "Unverified candidate",
+   "source": "",
+   "notes": "Endpoint and path unverified. SWORD importer unavailable.",
+   "language": "",
+   "review": ""
+  },
+  {
+   "id": "ftp-xiphos-org",
+   "name": "xiphos.org repository",
+   "protocol": "FTP",
+   "host": "ftp.xiphos.org",
+   "port": 0,
+   "target": "",
+   "status": "Unverified candidate",
+   "source": "",
+   "notes": "Endpoint and path unverified. SWORD importer unavailable.",
+   "language": "",
+   "review": ""
+  },
+  {
+   "id": "biblegateway-verse",
+   "name": "Bible Gateway Verse of the Day",
+   "protocol": "Atom",
+   "host": "www.biblegateway.com",
+   "port": 443,
+   "target": "/votd/get/?format=atom",
+   "status": "Officially documented",
+   "source": "https://www.biblegateway.com/info/rss/",
+   "notes": "The publisher documents this Atom path. The HTTPS equivalent returned application/atom+xml. Refresh manually.",
+   "language": "English",
+   "review": "2026-11-29"
+  },
+  {
+   "id": "ebible",
+   "name": "eBible.org translations",
+   "protocol": "Website",
+   "host": "ebible.org",
+   "port": 443,
+   "target": "/",
+   "status": "Officially documented",
+   "source": "https://ebible.org/",
+   "notes": "Review rights for each edition.",
+   "language": "",
+   "review": "2026-11-29"
+  },
+  {
+   "id": "crosswire-mirror",
+   "name": "CrossWire HTTPS mirror",
+   "protocol": "Catalog",
+   "host": "www.crosswire.org",
+   "port": 443,
+   "target": "/ftpmirror/pub/sword/raw/",
+   "status": "No externally verified service",
+   "source": "https://wiki.crosswire.org/Official_and_Affiliated_Module_Repositories",
+   "notes": "SWORD importer unavailable. Review module licenses.",
+   "language": "",
+   "review": "2026-11-29"
+  },
+  {
+   "id": "truth-for-life-daily",
+   "name": "Truth For Life Daily Program",
+   "protocol": "Podcast",
+   "host": "feeds.feedburner.com",
+   "port": 443,
+   "target": "/TruthForLife",
+   "status": "Officially documented",
+   "source": "https://www.truthforlife.org/broadcasts/podcast/",
+   "notes": "Truth For Life · Alistair Begg. Official subscription feed. Redistribution permission was not established.",
+   "language": "English",
+   "review": "2026-11-29"
+  },
+  {
+   "id": "truth-for-life-sermons",
+   "name": "Truth For Life Sermons",
+   "protocol": "Podcast",
+   "host": "feeds.feedburner.com",
+   "port": 443,
+   "target": "/TruthForLifeSermons",
+   "status": "Officially documented",
+   "source": "https://www.truthforlife.org/broadcasts/podcast/",
+   "notes": "Truth For Life · Alistair Begg. Official subscription feed. Redistribution permission was not established.",
+   "language": "English",
+   "review": "2026-11-29"
+  },
+  {
+   "id": "chalice-0",
+   "name": "Christian Chat Chalice",
+   "protocol": "IRC",
+   "host": "irc.christian-chat-chalice.com",
+   "port": 6697,
+   "target": "",
+   "status": "Officially documented",
+   "source": "https://christian-chat-chalice.com/chat/",
+   "notes": "Christian chat community with its own server. Plaintext port 6667 is also listed; Testament uses TLS on 6697.",
+   "language": "",
+   "review": "2026-12-11",
+   "category": "Christian community",
+   "security": "TLS",
+   "website": "https://christian-chat-chalice.com/",
+   "authentication": "None for guests. Nickname registration with services is optional.",
+   "access": "Free",
+   "method": "Official documentation review (web), 2026-12-11; no protocol connection",
+   "limitations": "Not yet connected by Testament. The community also lists channels on other networks; some of those listings are marked unavailable on its own page.",
+   "christian": true,
+   "channels": [
+    "#christian-chat-chalice"
+   ],
+   "verification": [
+    "Officially documented"
+   ]
+  },
+  {
+   "id": "irc-freshchat",
+   "name": "FreshChat",
+   "protocol": "IRC",
+   "host": "irc.freshchat.org",
+   "port": 6697,
+   "target": "",
+   "status": "Unverified candidate",
+   "source": "https://christian-chat-chalice.com/chat/",
+   "notes": "Lead only.",
+   "language": "",
+   "review": "2026-12-11",
+   "category": "Christian community",
+   "security": "TLS",
+   "method": "Third-party listings only, 2026-12-11; no official page confirmed the endpoint",
+   "limitations": "Listed by Christian Chat Chalice as an alternative network. No FreshChat documentation was found.",
+   "christian": true,
+   "channels": [
+    "#christian-chat-chalice"
+   ],
+   "verification": [
+    "Unverified candidate"
+   ]
+  },
+  {
+   "id": "jesus-chat-6667",
+   "name": "Jesus Chat",
+   "protocol": "IRC",
+   "host": "irc.jesus-chat.de",
+   "port": 6667,
+   "target": "",
+   "status": "Unverified candidate",
+   "source": "",
+   "notes": "German-language Christian chat.",
+   "language": "German",
+   "review": "2026-12-11",
+   "category": "Christian community",
+   "security": "Plaintext",
+   "method": "Earlier sprint lead; no official connection page found",
+   "limitations": "Transport and availability unverified.",
+   "christian": true,
+   "channels": [
+    "#themenchat"
+   ],
+   "verification": [
+    "Unverified candidate"
+   ]
+  },
+  {
+   "id": "jesus-chat-6698",
+   "name": "Jesus Chat",
+   "protocol": "IRC",
+   "host": "irc.jesus-chat.de",
+   "port": 6698,
+   "target": "",
+   "status": "Unverified candidate",
+   "source": "",
+   "notes": "German-language Christian chat.",
+   "language": "German",
+   "review": "2026-12-11",
+   "category": "Christian community",
+   "security": "Unknown",
+   "method": "Earlier sprint lead; no official connection page found",
+   "limitations": "Transport and availability unverified.",
+   "christian": true,
+   "channels": [
+    "#themenchat"
+   ],
+   "verification": [
+    "Unverified candidate"
+   ]
+  },
+  {
+   "id": "irc-libera-chat",
+   "name": "Libera.Chat",
+   "protocol": "IRC",
+   "host": "irc.libera.chat",
+   "port": 6697,
+   "target": "",
+   "status": "Transport verified",
+   "source": "https://libera.chat/guides/connect",
+   "notes": "Large free and open-source software network. TLS ports 6697, 7000 and 7070.",
+   "language": "",
+   "review": "2026-12-11",
+   "category": "General network",
+   "security": "TLS",
+   "website": "https://libera.chat/",
+   "authentication": "None for guests. Accounts are optional; Tor connections need an account with public-key SASL.",
+   "access": "Free",
+   "method": "TLS 1.3 handshake probe 2026-12-04; documentation re-read 2026-12-11",
+   "limitations": "Registration and messaging not yet verified. Christian channels on Libera use the ## off-topic prefix; none was verified.",
+   "alternates": [
+    "irc.eu.libera.chat:6697",
+    "irc.us.libera.chat:6697",
+    "irc.ipv4.libera.chat:6697",
+    "irc.ipv6.libera.chat:6697"
+   ],
+   "verification": [
+    "Officially documented",
+    "Transport verified"
+   ]
+  },
+  {
+   "id": "irc-oftc",
+   "name": "OFTC",
+   "protocol": "IRC",
+   "host": "irc.oftc.net",
+   "port": 6697,
+   "target": "",
+   "status": "Officially documented",
+   "source": "https://www.oftc.net/",
+   "notes": "Open-source community network. TLS on 6697 or 9999 with Let's Encrypt certificates; Tor permitted.",
+   "language": "",
+   "review": "2026-12-11",
+   "category": "General network",
+   "security": "TLS",
+   "website": "https://www.oftc.net/",
+   "authentication": "None for guests. Nickname registration with services is optional.",
+   "access": "Free",
+   "method": "Official documentation review (web), 2026-12-11; no protocol connection",
+   "limitations": "Not yet connected by Testament. #christian-fellowship is a historical listing only.",
+   "channels": [
+    "#christian-fellowship"
+   ],
+   "alternates": [
+    "irc.oftc.net:9999"
+   ],
+   "verification": [
+    "Officially documented"
+   ]
+  },
+  {
+   "id": "irc-dalnet",
+   "name": "DALnet",
+   "protocol": "IRC",
+   "host": "irc.dal.net",
+   "port": 6697,
+   "target": "",
+   "status": "Officially documented",
+   "source": "https://www.dal.net/news/shownews.php?id=67",
+   "notes": "Long-running general network with NickServ and ChanServ.",
+   "language": "",
+   "review": "2026-12-11",
+   "category": "General network",
+   "security": "TLS",
+   "website": "https://www.dal.net/",
+   "authentication": "None for guests. Nickname registration with services is optional.",
+   "access": "Free",
+   "method": "Official documentation review (web), 2026-12-11; no protocol connection",
+   "limitations": "DALnet announced TLS on 6697 in 2010 and warned that not every server supported it; the current server page gives no ports. The listed channels are unverified suggestions.",
+   "channels": [
+    "#Christian",
+    "#ChristianDebate",
+    "#Catholic"
+   ],
+   "verification": [
+    "Officially documented"
+   ]
+  },
+  {
+   "id": "irc-undernet",
+   "name": "Undernet",
+   "protocol": "IRC",
+   "host": "irc.undernet.org",
+   "port": 6667,
+   "target": "",
+   "status": "Officially documented",
+   "source": "https://www.undernet.org/servers.php",
+   "notes": "Channel registration is handled by the X service rather than NickServ.",
+   "language": "",
+   "review": "2026-12-11",
+   "category": "General network",
+   "security": "Plaintext",
+   "website": "https://www.undernet.org/",
+   "authentication": "None for guests. Nickname registration with services is optional.",
+   "access": "Free",
+   "method": "Official documentation review (web), 2026-12-11; no protocol connection",
+   "limitations": "The official server list documents ports 6660-6669 and 7000 only, with no TLS port, so connections are unencrypted. irc.undernet.org is IPv4-only; the irc6/eu6/us6 names add IPv6. #bible is a historical listing only.",
+   "channels": [
+    "#bible"
+   ],
+   "alternates": [
+    "irc6.undernet.org:6667",
+    "eu6.undernet.org:6667",
+    "us6.undernet.org:6667"
+   ],
+   "verification": [
+    "Officially documented"
+   ]
+  },
+  {
+   "id": "irc-efnet",
+   "name": "EFnet",
+   "protocol": "IRC",
+   "host": "irc.efnet.org",
+   "port": 6697,
+   "target": "",
+   "status": "Officially documented",
+   "source": "https://efnet.org/",
+   "notes": "Original general network. Documented ports 6667 (plain), 6697 and 9999 (TLS).",
+   "language": "",
+   "review": "2026-12-11",
+   "category": "General network",
+   "security": "TLS",
+   "website": "https://efnet.org/",
+   "authentication": "None. EFnet has no nickname services.",
+   "access": "Free",
+   "method": "Official documentation review (web), 2026-12-11; no protocol connection",
+   "limitations": "Earlier public reports describe self-signed or expired certificates on some EFnet servers; Testament refuses any certificate it cannot verify rather than downgrading. #christianity is a historical listing only.",
+   "channels": [
+    "#christianity"
+   ],
+   "alternates": [
+    "irc.efnet.org:9999"
+   ],
+   "verification": [
+    "Officially documented"
+   ]
+  },
+  {
+   "id": "irc-ircnet",
+   "name": "IRCnet",
+   "protocol": "IRC",
+   "host": "irc.ircnet.com",
+   "port": 6667,
+   "target": "",
+   "status": "Officially documented",
+   "source": "https://www.ircnet.com/servers",
+   "notes": "European general network.",
+   "language": "",
+   "review": "2026-12-11",
+   "category": "General network",
+   "security": "Plaintext",
+   "website": "https://www.ircnet.com/",
+   "authentication": "None. IRCnet has no nickname services.",
+   "access": "Free",
+   "method": "Official documentation review (web), 2026-12-11; no protocol connection",
+   "limitations": "The address distributes clients to an open server; most IRCnet servers accept only local users. No TLS port is documented on the official page, so connections are unencrypted.",
+   "verification": [
+    "Officially documented"
+   ]
+  },
+  {
+   "id": "irc-snoonet",
+   "name": "Snoonet",
+   "protocol": "IRC",
+   "host": "irc.snoonet.org",
+   "port": 6697,
+   "target": "",
+   "status": "Officially documented",
+   "source": "https://snoonet.org/irc-servers",
+   "notes": "Network that grew from Reddit communities. Let's Encrypt certificates.",
+   "language": "",
+   "review": "2026-12-11",
+   "category": "General network",
+   "security": "TLS",
+   "website": "https://snoonet.org/",
+   "authentication": "None for guests. Nickname registration with services is optional.",
+   "access": "Free",
+   "method": "Official documentation review (web), 2026-12-11; no protocol connection",
+   "limitations": "Server page last modified in 2021. Channels appear in third-party directory snapshots only.",
+   "channels": [
+    "#Christian",
+    "#christian-chat-chalice"
+   ],
+   "alternates": [
+    "eu-irc.snoonet.org:6697",
+    "asiapac-irc.snoonet.org:6697",
+    "ipv6-irc.snoonet.org:6697"
+   ],
+   "verification": [
+    "Officially documented"
+   ]
+  },
+  {
+   "id": "irc-swiftirc",
+   "name": "SwiftIRC",
+   "protocol": "IRC",
+   "host": "irc.swiftirc.net",
+   "port": 6697,
+   "target": "",
+   "status": "Officially documented",
+   "source": "https://www.swiftirc.net/info/",
+   "notes": "Documented ports 6666-6669, 7000 and 8080 (plain) and 6697 (TLS).",
+   "language": "",
+   "review": "2026-12-11",
+   "category": "General network",
+   "security": "TLS",
+   "website": "https://www.swiftirc.net/",
+   "authentication": "None for guests. Nickname registration with services is optional.",
+   "access": "Free",
+   "method": "Official documentation review (web), 2026-12-11; no protocol connection",
+   "limitations": "Channels were earlier leads associated with Christian Chat Chalice; their existence was not verified.",
+   "channels": [
+    "#Christian-Chat-Chalice",
+    "#Christian",
+    "#Bible-Study-Fellowship"
+   ],
+   "alternates": [
+    "fiery.swiftirc.net:6697",
+    "tardis.swiftirc.net:6697"
+   ],
+   "verification": [
+    "Officially documented"
+   ]
+  },
+  {
+   "id": "irc-rizon",
+   "name": "Rizon",
+   "protocol": "IRC",
+   "host": "irc.rizon.net",
+   "port": 6697,
+   "target": "",
+   "status": "Unverified candidate",
+   "source": "",
+   "notes": "Large general network.",
+   "language": "",
+   "review": "2026-12-11",
+   "category": "General network",
+   "security": "TLS",
+   "website": "https://rizon.net/",
+   "authentication": "None for guests. Nickname registration with services is optional.",
+   "access": "Free",
+   "method": "Third-party listings only, 2026-12-11; no official page confirmed the endpoint",
+   "limitations": "The official server wiki refused automated retrieval (HTTP 429). Ports come from third-party guides. #christians-fellowship is a historical listing only.",
+   "channels": [
+    "#christians-fellowship"
+   ],
+   "alternates": [
+    "irc.rizon.net:9999"
+   ],
+   "verification": [
+    "Unverified candidate"
+   ]
+  },
+  {
+   "id": "irc-quakenet",
+   "name": "QuakeNet",
+   "protocol": "IRC",
+   "host": "irc.quakenet.org",
+   "port": 6667,
+   "target": "",
+   "status": "Officially documented",
+   "source": "https://www.quakenet.org/servers",
+   "notes": "Gaming-oriented general network.",
+   "language": "",
+   "review": "2026-12-11",
+   "category": "General network",
+   "security": "Plaintext",
+   "website": "https://www.quakenet.org/",
+   "authentication": "None for guests. Accounts are created with the Q service.",
+   "access": "Free",
+   "method": "Official documentation review (web), 2026-12-11; no protocol connection",
+   "limitations": "The official server page gives hostnames but no ports and no TLS; third-party reports say TLS is not offered. Connections are unencrypted.",
+   "verification": [
+    "Officially documented"
+   ]
+  },
+  {
+   "id": "irc-gamesurge",
+   "name": "GameSurge",
+   "protocol": "IRC",
+   "host": "irc.gamesurge.net",
+   "port": 6667,
+   "target": "",
+   "status": "Unverified candidate",
+   "source": "https://gamesurge.net/newuser/",
+   "notes": "Gaming-oriented general network.",
+   "language": "",
+   "review": "2026-12-11",
+   "category": "General network",
+   "security": "Plaintext",
+   "website": "https://gamesurge.net/",
+   "authentication": "None for guests. Accounts are registered on the website only.",
+   "access": "Free",
+   "method": "Official new-user guide (2009) and third-party port listing, 2026-12-11",
+   "limitations": "The official guide dates from 2009 and lists no port; no TLS port was documented.",
+   "verification": [
+    "Unverified candidate"
+   ]
+  },
+  {
+   "id": "irc-history-chat4all",
+   "name": "Chat4All #christian-fellowship",
+   "protocol": "IRC",
+   "host": "",
+   "port": 0,
+   "target": "#christian-fellowship",
+   "status": "Unavailable or historical",
+   "source": "",
+   "notes": "",
+   "language": "",
+   "review": "",
+   "category": "Christian channel",
+   "method": "Historical listing; not re-verified",
+   "limitations": "No current network endpoint is known.",
+   "christian": true,
+   "verification": [
+    "Unavailable or historical"
+   ]
+  },
+  {
+   "id": "irc-history-chatopia",
+   "name": "Chatopia #christian",
+   "protocol": "IRC",
+   "host": "",
+   "port": 0,
+   "target": "#christian",
+   "status": "Unavailable or historical",
+   "source": "",
+   "notes": "",
+   "language": "",
+   "review": "",
+   "category": "Christian channel",
+   "method": "Historical listing; not re-verified",
+   "limitations": "No current network endpoint is known.",
+   "christian": true,
+   "verification": [
+    "Unavailable or historical"
+   ]
+  },
+  {
+   "id": "xmpp-jabber-org",
+   "name": "Jabber.org",
+   "protocol": "XMPP",
+   "host": "jabber.org",
+   "port": 5222,
+   "target": "",
+   "status": "Transport verified",
+   "source": "https://jabber.org/faq",
+   "notes": "",
+   "language": "",
+   "review": "2026-12-11",
+   "category": "Public XMPP service",
+   "security": "STARTTLS",
+   "website": "https://www.jabber.org/",
+   "authentication": "Account required.",
+   "access": "Free; automated account creation is currently disabled",
+   "method": "XMPP STARTTLS and TLS 1.3 certificate probe 2026-12-04, stopped before SASL; FAQ re-read 2026-12-11",
+   "limitations": "New accounts cannot currently be created automatically. Room creation on conference.jabber.org is limited to administrators.",
+   "verification": [
+    "Officially documented",
+    "Transport verified",
+    "Authentication required"
+   ]
+  },
+  {
+   "id": "xmpp-jabber-de",
+   "name": "Jabber.de",
+   "protocol": "XMPP",
+   "host": "jabber.de",
+   "port": 5222,
+   "target": "",
+   "status": "Officially documented",
+   "source": "https://www.jabber.de/",
+   "notes": "",
+   "language": "German",
+   "review": "2026-12-11",
+   "category": "Public XMPP service",
+   "security": "STARTTLS",
+   "website": "https://www.jabber.de/",
+   "authentication": "Account required.",
+   "access": "Free; web registration",
+   "method": "Official documentation review (web), 2026-12-11; no protocol connection",
+   "limitations": "Port 5222 is the standard XMPP client port; the homepage does not list ports. Not yet connected by Testament.",
+   "verification": [
+    "Officially documented",
+    "Authentication required"
+   ]
+  },
+  {
+   "id": "xmpp-xmpp-is",
+   "name": "XMPP.is",
+   "protocol": "XMPP",
+   "host": "xmpp.is",
+   "port": 5222,
+   "target": "",
+   "status": "Officially documented",
+   "source": "https://xmpp.is/",
+   "notes": "",
+   "language": "",
+   "review": "2026-12-11",
+   "category": "Public XMPP service",
+   "security": "STARTTLS",
+   "website": "https://xmpp.is/",
+   "authentication": "Account required.",
+   "access": "Free; web registration",
+   "method": "Official documentation review (web), 2026-12-11; no protocol connection",
+   "limitations": "Ports are documented on a separate server page that was not reviewed; 5222 is the XMPP standard. Not yet connected by Testament.",
+   "verification": [
+    "Officially documented",
+    "Authentication required"
+   ]
+  },
+  {
+   "id": "xmpp-disroot",
+   "name": "Disroot",
+   "protocol": "XMPP",
+   "host": "disroot.org",
+   "port": 5222,
+   "target": "",
+   "status": "Officially documented",
+   "source": "https://disroot.org/en/services/xmpp",
+   "notes": "",
+   "language": "",
+   "review": "2026-12-11",
+   "category": "Public XMPP service",
+   "security": "STARTTLS",
+   "website": "https://disroot.org/",
+   "authentication": "Disroot account required.",
+   "access": "Free; sign-up through the Disroot user portal",
+   "method": "Official documentation review (web), 2026-12-11; no protocol connection",
+   "limitations": "Not yet connected by Testament.",
+   "verification": [
+    "Officially documented",
+    "Authentication required"
+   ]
+  },
+  {
+   "id": "xmpp-conversations-im",
+   "name": "Conversations.im",
+   "protocol": "XMPP",
+   "host": "conversations.im",
+   "port": 5222,
+   "target": "",
+   "status": "Officially documented",
+   "source": "https://account.conversations.im/",
+   "notes": "",
+   "language": "",
+   "review": "2026-12-11",
+   "category": "Public XMPP service",
+   "security": "STARTTLS",
+   "website": "https://conversations.im/",
+   "authentication": "Account required.",
+   "access": "Paid domain hosting advertised; free registration not confirmed",
+   "method": "Official documentation review (web), 2026-12-11; no protocol connection",
+   "limitations": "Account creation requires a client with in-band registration. Not yet connected by Testament.",
+   "verification": [
+    "Officially documented",
+    "Authentication required"
+   ]
+  },
+  {
+   "id": "xmpp-404-city",
+   "name": "404.city",
+   "protocol": "XMPP",
+   "host": "404.city",
+   "port": 5222,
+   "target": "",
+   "status": "Officially documented",
+   "source": "https://404.city/",
+   "notes": "",
+   "language": "",
+   "review": "2026-12-11",
+   "category": "Public XMPP service",
+   "security": "STARTTLS",
+   "website": "https://404.city/",
+   "authentication": "Account required.",
+   "access": "Registration temporarily unavailable",
+   "method": "Official documentation review (web), 2026-12-11; no protocol connection",
+   "limitations": "The operator says registration and account changes are temporarily unavailable while a new engine is built.",
+   "verification": [
+    "Officially documented",
+    "Authentication required"
+   ]
+  },
+  {
+   "id": "xmpp-jabber-at",
+   "name": "Jabber.at",
+   "protocol": "XMPP",
+   "host": "jabber.at",
+   "port": 5222,
+   "target": "",
+   "status": "Officially documented",
+   "source": "https://jabber.at/",
+   "notes": "",
+   "language": "",
+   "review": "2026-12-11",
+   "category": "Public XMPP service",
+   "security": "STARTTLS",
+   "website": "https://jabber.at/",
+   "authentication": "Account required.",
+   "access": "Registration closed since 2019",
+   "method": "Official documentation review (web), 2026-12-11; no protocol connection",
+   "limitations": "Existing accounts only.",
+   "verification": [
+    "Officially documented",
+    "Authentication required"
+   ]
+  },
+  {
+   "id": "xmpp",
+   "name": "Christian XMPP discovery",
+   "protocol": "XMPP",
+   "host": "",
+   "port": 0,
+   "target": "",
+   "status": "No externally verified service",
+   "source": "",
+   "notes": "Native XMPP is qualified with local fixtures.",
+   "language": "",
+   "review": "2026-12-11",
+   "category": "Christian community",
+   "method": "Public MUC directory search attempted 2026-12-11",
+   "limitations": "No public Christian room JID could be verified. Confirm a room and its service before adding it.",
+   "christian": true,
+   "verification": [
+    "No externally verified service"
+   ]
+  },
+  {
+   "id": "eternal-september",
+   "name": "Eternal September",
+   "protocol": "Usenet",
+   "host": "news.eternal-september.org",
+   "port": 563,
+   "target": "",
+   "status": "Transport verified",
+   "source": "https://www.eternal-september.org/",
+   "notes": "Text newsgroups only. Retention 160 days for Big 8, 130 days for alt.*.",
+   "language": "",
+   "review": "2026-12-11",
+   "category": "Free text Usenet",
+   "security": "TLS",
+   "website": "https://www.eternal-september.org/",
+   "authentication": "Account required to read and post.",
+   "access": "Free; online registration (disposable email addresses refused)",
+   "method": "TLS, greeting and CAPABILITIES probe 2026-12-04; documentation re-read 2026-12-11",
+   "limitations": "Unauthenticated LIST ACTIVE soc.religion.christian* returned no rows; article access needs an account.",
+   "verification": [
+    "Officially documented",
+    "Transport verified",
+    "Authentication required"
+   ]
+  },
+  {
+   "id": "phreaknet",
+   "name": "PhreakNet",
+   "protocol": "Usenet",
+   "host": "news.phreaknet.org",
+   "port": 563,
+   "target": "",
+   "status": "Transport verified",
+   "source": "https://phreaknet.org/news",
+   "notes": "One christnet.* group matched in the 2026-12-04 listing.",
+   "language": "",
+   "review": "2026-12-04",
+   "category": "Free text Usenet",
+   "security": "TLS",
+   "authentication": "Not required to list groups.",
+   "access": "Free",
+   "method": "TLS, greeting, CAPABILITIES and LIST ACTIVE probe 2026-12-04",
+   "limitations": "The website refused automated retrieval on 2026-12-11 (HTTP 403). Article access untested.",
+   "channels": [
+    "christnet.*"
+   ],
+   "verification": [
+    "Transport verified",
+    "Community existence verified"
+   ]
+  },
+  {
+   "id": "solani",
+   "name": "Solani",
+   "protocol": "Usenet",
+   "host": "news.solani.org",
+   "port": 563,
+   "target": "",
+   "status": "Transport verified",
+   "source": "https://solani.org/help/",
+   "notes": "Port 119 plain and 563 TLS with Let's Encrypt certificates.",
+   "language": "",
+   "review": "2026-12-11",
+   "category": "Free text Usenet",
+   "security": "TLS",
+   "website": "https://www.solani.org/",
+   "authentication": "Login required for groups outside solani.*; posting needs a valid sender address.",
+   "access": "Free",
+   "method": "TLS, greeting and CAPABILITIES probe 2026-12-04; help page re-read 2026-12-11",
+   "limitations": "Unauthenticated LIST ACTIVE returned 480 (authentication required).",
+   "verification": [
+    "Officially documented",
+    "Transport verified",
+    "Authentication required"
+   ]
+  },
+  {
+   "id": "usenet-ovh",
+   "name": "Usenet.ovh",
+   "protocol": "Usenet",
+   "host": "news.usenet.ovh",
+   "port": 0,
+   "target": "",
+   "status": "Officially documented",
+   "source": "https://usenet.ovh/",
+   "notes": "",
+   "language": "French",
+   "review": "2026-12-11",
+   "category": "Free text Usenet",
+   "security": "Unknown",
+   "website": "https://usenet.ovh/",
+   "authentication": "Reading is open; posting requires an account requested by email.",
+   "access": "Free",
+   "method": "Official documentation review (web), 2026-12-11; no protocol connection",
+   "limitations": "Ports and TLS are not documented, so the entry is listed without a port and is not connectable yet.",
+   "verification": [
+    "Officially documented"
+   ]
+  },
+  {
+   "id": "mixmin",
+   "name": "Mixmin",
+   "protocol": "Usenet",
+   "host": "news.mixmin.net",
+   "port": 0,
+   "target": "",
+   "status": "Unverified candidate",
+   "source": "",
+   "notes": "",
+   "language": "",
+   "review": "2026-12-11",
+   "category": "Free text Usenet",
+   "method": "Earlier sprint lead; website checked 2026-12-11",
+   "limitations": "The mixmin.net site documents no news service and news.mixmin.net presented a certificate for other names over HTTPS.",
+   "verification": [
+    "Unverified candidate"
+   ]
+  },
+  {
+   "id": "sunsite-dk",
+   "name": "SunSITE.dk",
+   "protocol": "Usenet",
+   "host": "news.sunsite.dk",
+   "port": 0,
+   "target": "",
+   "status": "Unverified candidate",
+   "source": "",
+   "notes": "",
+   "language": "",
+   "review": "2026-12-11",
+   "category": "Free text Usenet",
+   "method": "Website unreachable 2026-12-11",
+   "limitations": "The project website did not answer (timeout and connection refused); status unknown.",
+   "verification": [
+    "Unverified candidate"
+   ]
+  },
+  {
+   "id": "paganini",
+   "name": "Paganini",
+   "protocol": "Usenet",
+   "host": "",
+   "port": 0,
+   "target": "",
+   "status": "Unverified candidate",
+   "source": "",
+   "notes": "",
+   "language": "",
+   "review": "2026-12-11",
+   "category": "Free text Usenet",
+   "method": "Search 2026-12-11",
+   "limitations": "No official page for a Paganini news server was found; the similarly named website is a personal site.",
+   "verification": [
+    "Unverified candidate"
+   ]
+  },
+  {
+   "id": "usenet-farm",
+   "name": "Usenet.Farm",
+   "protocol": "Usenet",
+   "host": "",
+   "port": 0,
+   "target": "",
+   "status": "Officially documented",
+   "source": "https://usenet.farm/",
+   "notes": "",
+   "language": "",
+   "review": "2026-11-29",
+   "category": "Commercial Usenet",
+   "authentication": "Email enrollment required.",
+   "access": "10 GB free trial without payment details",
+   "method": "Official documentation review 2026-11-29",
+   "limitations": "Binary provider; listed for information only.",
+   "verification": [
+    "Officially documented",
+    "Authentication required"
+   ]
+  },
+  {
+   "id": "group-0",
+   "name": "soc.religion.christian",
+   "protocol": "Usenet",
+   "host": "",
+   "port": 0,
+   "target": "soc.religion.christian",
+   "status": "Unavailable or historical",
+   "source": "",
+   "notes": "",
+   "language": "",
+   "review": "",
+   "category": "Christian newsgroup",
+   "method": "Historical listing; not re-verified",
+   "limitations": "Historical newsgroup. Carriage and activity vary by server.",
+   "christian": true,
+   "verification": [
+    "Unavailable or historical"
+   ]
+  },
+  {
+   "id": "group-1",
+   "name": "talk.religion.christian",
+   "protocol": "Usenet",
+   "host": "",
+   "port": 0,
+   "target": "talk.religion.christian",
+   "status": "Unavailable or historical",
+   "source": "",
+   "notes": "",
+   "language": "",
+   "review": "",
+   "category": "Christian newsgroup",
+   "method": "Historical listing; not re-verified",
+   "limitations": "Historical newsgroup. Carriage and activity vary by server.",
+   "christian": true,
+   "verification": [
+    "Unavailable or historical"
+   ]
+  },
+  {
+   "id": "group-2",
+   "name": "alt.bible",
+   "protocol": "Usenet",
+   "host": "",
+   "port": 0,
+   "target": "alt.bible",
+   "status": "Unavailable or historical",
+   "source": "",
+   "notes": "",
+   "language": "",
+   "review": "",
+   "category": "Christian newsgroup",
+   "method": "Historical listing; not re-verified",
+   "limitations": "Historical newsgroup. Carriage and activity vary by server.",
+   "christian": true,
+   "verification": [
+    "Unavailable or historical"
+   ]
+  },
+  {
+   "id": "group-3",
+   "name": "christnet.*",
+   "protocol": "Usenet",
+   "host": "",
+   "port": 0,
+   "target": "christnet.*",
+   "status": "Community existence verified",
+   "source": "https://phreaknet.org/news",
+   "notes": "",
+   "language": "",
+   "review": "2026-12-04",
+   "category": "Christian newsgroup",
+   "method": "Unauthenticated TLS LIST ACTIVE on PhreakNet 2026-12-04",
+   "limitations": "One group matched. Article access untested.",
+   "christian": true,
+   "verification": [
+    "Community existence verified"
+   ]
+  },
+  {
+   "id": "bible-bbs",
+   "name": "Bible BBS",
+   "protocol": "Telnet",
+   "host": "telnetbible.com",
+   "port": 6400,
+   "target": "",
+   "status": "Transport verified",
+   "source": "",
+   "notes": "Historical cleartext Telnet board.",
+   "language": "",
+   "review": "2026-12-04",
+   "category": "Christian BBS",
+   "security": "Plaintext",
+   "method": "TCP probe 2026-12-04",
+   "limitations": "TCP accepted and three bytes arrived without negotiation. A banner and interactive session remain unverified.",
+   "christian": true,
+   "verification": [
+    "Transport verified"
+   ]
+  },
+  {
+   "id": "christian-fellowship-bbs",
+   "name": "Christian Fellowship BBS",
+   "protocol": "Telnet",
+   "host": "cfbbs.no-ip.com",
+   "port": 26,
+   "target": "",
+   "status": "Transport verified",
+   "source": "https://www.telnetbbsguide.com/",
+   "notes": "PCBoard board on FidoNet, ILink and FamilyNet. Non-standard Telnet port 26.",
+   "language": "",
+   "review": "2026-12-04",
+   "category": "Christian BBS",
+   "security": "Plaintext",
+   "method": "TCP probe 2026-12-04; Telnet BBS Guide listing reviewed 2026-12-11",
+   "limitations": "TCP accepted, but no greeting arrived within four seconds.",
+   "christian": true,
+   "verification": [
+    "Transport verified"
+   ]
+  },
+  {
+   "id": "armageddon-bbs",
+   "name": "Armageddon BBS",
+   "protocol": "Telnet",
+   "host": "armageddonbbs.net",
+   "port": 2300,
+   "target": "",
+   "status": "Unverified candidate",
+   "source": "https://www.telnetbbsguide.com/",
+   "notes": "Hermes BBS software.",
+   "language": "",
+   "review": "2026-12-11",
+   "category": "Christian BBS",
+   "security": "Plaintext",
+   "method": "Third-party listings only, 2026-12-11; no official page confirmed the endpoint",
+   "limitations": "Listed by the Telnet BBS Guide as specializing in Christian content and back online in October 2026. Not connected by Testament.",
+   "christian": true,
+   "verification": [
+    "Unverified candidate"
+   ]
+  },
+  {
+   "id": "chosenman-bbs",
+   "name": "Chosenman BBS",
+   "protocol": "Telnet",
+   "host": "",
+   "port": 0,
+   "target": "",
+   "status": "Unverified candidate",
+   "source": "",
+   "notes": "",
+   "language": "",
+   "review": "2026-12-11",
+   "category": "Christian BBS",
+   "method": "Search 2026-12-11",
+   "limitations": "No current listing or endpoint was found.",
+   "christian": true,
+   "verification": [
+    "Unverified candidate"
+   ]
+  },
+  {
+   "id": "phreaknet-bbs",
+   "name": "PhreakNet BBS",
+   "protocol": "Telnet",
+   "host": "",
+   "port": 0,
+   "target": "",
+   "status": "Unverified candidate",
+   "source": "",
+   "notes": "",
+   "language": "",
+   "review": "2026-12-11",
+   "category": "General BBS",
+   "method": "Search 2026-12-11",
+   "limitations": "The PhreakNet website refused automated retrieval; no BBS endpoint was confirmed.",
+   "verification": [
+    "Unverified candidate"
+   ]
+  }
+ ]
+}

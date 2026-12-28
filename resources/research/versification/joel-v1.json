@@ -1,0 +1,125 @@
+{
+  "version": 1,
+  "mappings": [
+    {
+      "from": "oshb",
+      "to": "engwebp",
+      "status": "exact",
+      "source": [
+        "JOL.3.1"
+      ],
+      "target": [
+        "JOL.2.28"
+      ],
+      "provenance": "OSHB VerseMap db6c5c9b46b8f39346f10915ddb1a70dcd429901 WLC-to-KJV full; WEB verse boundaries reviewed against OSHB Joel 3:1–5. Source SHA-256 6cd269ca3dccef2cb944b9d9dd8afc950f929dab53a534f1268d23affa983163"
+    },
+    {
+      "from": "engwebp",
+      "to": "oshb",
+      "status": "exact",
+      "source": [
+        "JOL.2.28"
+      ],
+      "target": [
+        "JOL.3.1"
+      ],
+      "provenance": "OSHB VerseMap db6c5c9b46b8f39346f10915ddb1a70dcd429901 WLC-to-KJV full; WEB verse boundaries reviewed against OSHB Joel 3:1–5. Source SHA-256 6cd269ca3dccef2cb944b9d9dd8afc950f929dab53a534f1268d23affa983163"
+    },
+    {
+      "from": "oshb",
+      "to": "engwebp",
+      "status": "exact",
+      "source": [
+        "JOL.3.2"
+      ],
+      "target": [
+        "JOL.2.29"
+      ],
+      "provenance": "OSHB VerseMap db6c5c9b46b8f39346f10915ddb1a70dcd429901 WLC-to-KJV full; WEB verse boundaries reviewed against OSHB Joel 3:1–5. Source SHA-256 6cd269ca3dccef2cb944b9d9dd8afc950f929dab53a534f1268d23affa983163"
+    },
+    {
+      "from": "engwebp",
+      "to": "oshb",
+      "status": "exact",
+      "source": [
+        "JOL.2.29"
+      ],
+      "target": [
+        "JOL.3.2"
+      ],
+      "provenance": "OSHB VerseMap db6c5c9b46b8f39346f10915ddb1a70dcd429901 WLC-to-KJV full; WEB verse boundaries reviewed against OSHB Joel 3:1–5. Source SHA-256 6cd269ca3dccef2cb944b9d9dd8afc950f929dab53a534f1268d23affa983163"
+    },
+    {
+      "from": "oshb",
+      "to": "engwebp",
+      "status": "exact",
+      "source": [
+        "JOL.3.3"
+      ],
+      "target": [
+        "JOL.2.30"
+      ],
+      "provenance": "OSHB VerseMap db6c5c9b46b8f39346f10915ddb1a70dcd429901 WLC-to-KJV full; WEB verse boundaries reviewed against OSHB Joel 3:1–5. Source SHA-256 6cd269ca3dccef2cb944b9d9dd8afc950f929dab53a534f1268d23affa983163"
+    },
+    {
+      "from": "engwebp",
+      "to": "oshb",
+      "status": "exact",
+      "source": [
+        "JOL.2.30"
+      ],
+      "target": [
+        "JOL.3.3"
+      ],
+      "provenance": "OSHB VerseMap db6c5c9b46b8f39346f10915ddb1a70dcd429901 WLC-to-KJV full; WEB verse boundaries reviewed against OSHB Joel 3:1–5. Source SHA-256 6cd269ca3dccef2cb944b9d9dd8afc950f929dab53a534f1268d23affa983163"
+    },
+    {
+      "from": "oshb",
+      "to": "engwebp",
+      "status": "exact",
+      "source": [
+        "JOL.3.4"
+      ],
+      "target": [
+        "JOL.2.31"
+      ],
+      "provenance": "OSHB VerseMap db6c5c9b46b8f39346f10915ddb1a70dcd429901 WLC-to-KJV full; WEB verse boundaries reviewed against OSHB Joel 3:1–5. Source SHA-256 6cd269ca3dccef2cb944b9d9dd8afc950f929dab53a534f1268d23affa983163"
+    },
+    {
+      "from": "engwebp",
+      "to": "oshb",
+      "status": "exact",
+      "source": [
+        "JOL.2.31"
+      ],
+      "target": [
+        "JOL.3.4"
+      ],
+      "provenance": "OSHB VerseMap db6c5c9b46b8f39346f10915ddb1a70dcd429901 WLC-to-KJV full; WEB verse boundaries reviewed against OSHB Joel 3:1–5. Source SHA-256 6cd269ca3dccef2cb944b9d9dd8afc950f929dab53a534f1268d23affa983163"
+    },
+    {
+      "from": "oshb",
+      "to": "engwebp",
+      "status": "exact",
+      "source": [
+        "JOL.3.5"
+      ],
+      "target": [
+        "JOL.2.32"
+      ],
+      "provenance": "OSHB VerseMap db6c5c9b46b8f39346f10915ddb1a70dcd429901 WLC-to-KJV full; WEB verse boundaries reviewed against OSHB Joel 3:1–5. Source SHA-256 6cd269ca3dccef2cb944b9d9dd8afc950f929dab53a534f1268d23affa983163"
+    },
+    {
+      "from": "engwebp",
+      "to": "oshb",
+      "status": "exact",
+      "source": [
+        "JOL.2.32"
+      ],
+      "target": [
+        "JOL.3.5"
+      ],
+      "provenance": "OSHB VerseMap db6c5c9b46b8f39346f10915ddb1a70dcd429901 WLC-to-KJV full; WEB verse boundaries reviewed against OSHB Joel 3:1–5. Source SHA-256 6cd269ca3dccef2cb944b9d9dd8afc950f929dab53a534f1268d23affa983163"
+    }
+  ]
+}

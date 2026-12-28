@@ -1,0 +1,166 @@
+QMainWindow, QDialog { background: #121418; }
+QWidget { color: #F1EFE8; font-size: 14px; }
+QToolButton, QPushButton, QMenu, QTabBar, QStatusBar, QLabel#workspaceTitle, QLabel#panelTitle {
+    font-family: "DejaVu Sans Mono", monospace;
+}
+QFrame#woodPanel, QFrame#parchmentFrame, QTabWidget::pane {
+    background: #1C1F24;
+    border: 1px solid #515761;
+}
+QLabel#workspaceTitle, QLabel#panelTitle {
+    color: #F4C542;
+    font-weight: bold;
+    background: transparent;
+    padding: 4px;
+}
+QLabel#workspaceTitle { font-size: 19px; }
+QToolButton, QPushButton, QComboBox, QTabBar::tab {
+    background: #272B31;
+    border: 1px solid #515761;
+    padding: 4px 6px;
+}
+QToolButton:hover, QPushButton:hover, QComboBox:hover, QTabBar::tab:hover {
+    background: #343941;
+    border-color: #A1A6AF;
+}
+QToolButton:checked, QPushButton:checked, QTabBar::tab:selected {
+    background: #76551B;
+    border-color: #F4C542;
+    color: #F1EFE8;
+}
+QToolButton:focus, QPushButton:focus, QComboBox:focus, QLineEdit:focus,
+QPlainTextEdit:focus, QAbstractItemView:focus, QSpinBox:focus {
+    border: 1px solid #FFE17A;
+}
+QToolButton#navButton:focus { border: 1px solid #FFF0A0; background: #515761; }
+QToolButton#navButton:checked:focus { border: 1px solid #FFF0A0; background: #76551B; }
+QToolButton:disabled, QPushButton:disabled, QComboBox:disabled, QTabBar::tab:disabled {
+    background: #20242A;
+    border-color: #3B4149;
+    color: #A1A6AF;
+}
+QLineEdit, QPlainTextEdit, QSpinBox, QDoubleSpinBox, QAbstractItemView {
+    background: #1C1F24;
+    color: #F1EFE8;
+    border: 1px solid #515761;
+    selection-background-color: #76551B;
+    selection-color: #F1EFE8;
+}
+QLineEdit, QSpinBox, QDoubleSpinBox { padding: 3px; }
+QStatusBar, QMenu { background: #272B31; border: 1px solid #515761; }
+QMenu::item { padding: 4px 18px 4px 8px; }
+QMenu::item:selected { background: #76551B; }
+QMenu::item:disabled { color: #A1A6AF; }
+QToolTip { background: #272B31; color: #F1EFE8; border: 1px solid #A1A6AF; }
+QScrollArea, QScrollArea > QWidget > QWidget { background: #121418; border: none; }
+QSplitter::handle { background: #515761; width: 5px; }
+QSplitter::handle:hover { background: #F4C542; }
+QScrollBar:vertical { background: #20242A; width: 12px; }
+QScrollBar:horizontal { background: #20242A; height: 10px; }
+QScrollBar::handle { background: #69717D; min-height: 24px; min-width: 24px; }
+QScrollBar::handle:hover { background: #A1A6AF; }
+QScrollBar::add-line, QScrollBar::sub-line { width: 0; height: 0; }
+QScrollBar::add-page, QScrollBar::sub-page { background: transparent; }
+QTextBrowser#scripturePaper, QTextBrowser#parchment {
+    color: #39291A;
+    border: 1px solid #807156;
+    selection-background-color: #C6A660;
+    selection-color: #20170D;
+}
+QWidget#researchControls QPushButton { padding: 2px 6px; }
+QTextBrowser { background: #1C1F24; color: #F1EFE8; }
+QTextBrowser#scripturePaper, QTextBrowser#parchment {
+    background: #F1E1B8;
+    color: #39291A;
+}
+
+QPushButton#modernWordmark {
+    color: #F4C542;
+    font: bold 15px "DejaVu Sans Mono";
+    padding: 0 4px;
+    background: transparent;
+    border-color: transparent;
+}
+QLabel#workspaceTitle { font-size: 17px; padding: 2px 3px; }
+QLabel#panelTitle { padding: 2px 3px; }
+QLabel#buddyMessage { padding: 2px 3px; }
+QFrame#parchmentFrame { border: none; }
+QTabWidget::pane { border-color: #3B4149; }
+QToolButton#navButton {
+    font-size: 11px;
+    padding: 1px;
+    min-width: 74px;
+    max-width: 74px;
+    min-height: 47px;
+    max-height: 47px;
+}
+QToolButton#modernMenuButton {
+    background: #1C1F24;
+    color: #F4C542;
+    padding: 3px 5px;
+}
+QToolButton#modernMenuButton:hover { background: #343941; }
+QToolButton#modernMenuButton:focus { border: 1px solid #FFF0A0; }
+QToolButton#modernMenuButton::menu-indicator { width: 0; }
+QAbstractItemView::item:selected { background: #76551B; color: #FFF4D1; }
+QTreeWidget#scriptureLibraryTree::item { padding: 2px 1px; }
+QWidget#researchControls QPushButton, QToolButton#transferStatus { padding: 1px 5px; }
+
+QLabel#scriptureStatus { padding: 0 4px; color: #F4C542; }
+QTableWidget#downloadsTransferTable { gridline-color: #515761; }
+QHeaderView::section {
+    background: #272B31;
+    color: #F1EFE8;
+    padding: 4px;
+    border: 1px solid #515761;
+}
+
+
+QTabBar#workspaceRouteTabs {
+    background: #1C1F24;
+    border-bottom: 1px solid #515761;
+}
+QTabBar#workspaceRouteTabs::tab {
+    font-size: 12px;
+    background: #1C1F24;
+    color: #E5E3DB;
+    border: 1px solid transparent;
+    border-bottom: 2px solid transparent;
+    padding: 4px 8px;
+}
+QTabBar#workspaceRouteTabs::tab:hover {
+    background: #343941;
+    border-bottom-color: #A1A6AF;
+}
+QTabBar#workspaceRouteTabs::tab:selected {
+    background: #272B31;
+    color: #FFE17A;
+    border-bottom-color: #F4C542;
+}
+QTabBar#workspaceRouteTabs::tab:selected:focus {
+    border: 1px solid #FFF0A0;
+    border-bottom: 2px solid #F4C542;
+}
+
+
+QPushButton#modernWordmark:hover { color: #FFF0A0; background: #272B31; }
+QPushButton#modernWordmark:focus { border-color: #FFF0A0; }
+QLabel#wordsCross { color: #E7BF69; font: 20px "DejaVu Sans"; }
+QLabel#wordsAttribution { color: #E7BF69; font: 12px "DejaVu Serif"; }
+QLabel#wordsHeading { color: #F0CB7C; font: bold 19px "DejaVu Serif"; }
+QLabel#wordsQuotation { color: #F4E9D4; font: 17px "DejaVu Serif"; padding: 5px 0; }
+QFrame#wordsSeparator { background: #A58652; border: none; }
+QPushButton#wordsReference, QToolButton#wordsRefresh {
+    color: #F0CB7C;
+    background: transparent;
+    border-color: transparent;
+    padding: 2px 5px;
+}
+QPushButton#wordsReference { font: bold 14px "DejaVu Serif"; }
+QToolButton#wordsRefresh { font: 17px "DejaVu Sans"; }
+QPushButton#wordsReference:hover, QToolButton#wordsRefresh:hover { background: #3B3022; }
+QPushButton#wordsReference:focus, QToolButton#wordsRefresh:focus { border-color: #FFF0A0; }
+
+QFrame[embeddedStudyBuddy="true"] { background: #1C1F24; border: 1px solid #515761; }
+QToolButton#embeddedBuddyToggle:checked { background: #343941; color: #FFE17A; }
+QToolButton#embeddedBuddyToggle:focus { border-color: #FFF0A0; }

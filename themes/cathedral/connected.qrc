@@ -1,0 +1,13 @@
+<RCC>
+  <qresource prefix="/testament-cathedral-connected">
+    <file>art/connected/header-panorama.png</file>
+    <file>art/connected/stained-glass-column.png</file>
+    <file>art/connected/navigation-backing.png</file>
+    <file>art/connected/workspace-top.png</file>
+    <file>art/connected/workspace-left.png</file>
+    <file>art/connected/workspace-right.png</file>
+    <file>art/connected/workspace-bottom.png</file>
+    <file>art/connected/footer-left.png</file>
+    <file>art/connected/footer-main.png</file>
+  </qresource>
+</RCC>

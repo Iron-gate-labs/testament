@@ -1,0 +1,22 @@
+<RCC>
+  <qresource prefix="/testament-artwork">
+    <file>modern/icons/nav.browser/38x32.png</file>
+    <file>modern/icons/nav.browser/76x64.png</file>
+    <file>modern/icons/nav.downloads/38x32.png</file>
+    <file>modern/icons/nav.downloads/76x64.png</file>
+    <file>modern/icons/nav.fellowship/38x32.png</file>
+    <file>modern/icons/nav.fellowship/76x64.png</file>
+    <file>modern/icons/nav.library/38x32.png</file>
+    <file>modern/icons/nav.library/76x64.png</file>
+    <file>modern/icons/nav.media/38x32.png</file>
+    <file>modern/icons/nav.media/76x64.png</file>
+    <file>modern/icons/nav.research/38x32.png</file>
+    <file>modern/icons/nav.research/76x64.png</file>
+    <file>modern/icons/nav.scriptures/38x32.png</file>
+    <file>modern/icons/nav.scriptures/76x64.png</file>
+    <file>modern/icons/nav.study/38x32.png</file>
+    <file>modern/icons/nav.study/76x64.png</file>
+    <file>modern/icons/nav.mail/38x32.png</file>
+    <file>modern/icons/nav.mail/76x64.png</file>
+  </qresource>
+</RCC>

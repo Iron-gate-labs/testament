@@ -1,0 +1,14 @@
+<RCC>
+  <qresource prefix="/testament-artwork">
+    <file>buddy/idle.png</file>
+    <file>buddy/write.png</file>
+    <file>buddy/read.png</file>
+    <file>buddy/think.png</file>
+    <file>buddy/explain.png</file>
+    <file>buddy/welcome.png</file>
+    <file>buddy/happy.png</file>
+    <file>buddy/pray.png</file>
+    <file>buddy/rest.png</file>
+    <file>buddy/talk.png</file>
+  </qresource>
+</RCC>

@@ -1,0 +1,14 @@
+<RCC>
+    <qresource prefix="/cathedral">
+        <file>assets/study.png</file>
+        <file>assets/settings.png</file>
+        <file>assets/scriptures.png</file>
+        <file>assets/media.png</file>
+        <file>assets/library.png</file>
+        <file>assets/fellowship.png</file>
+        <file>assets/connections.png</file>
+        <file>assets/buddy.png</file>
+        <file>assets/paper-soft.png</file>
+        <file>assets/buddy-art.png</file>
+    </qresource>
+</RCC>

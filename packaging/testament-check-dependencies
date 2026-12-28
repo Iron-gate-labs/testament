@@ -1,0 +1,46 @@
+#!/bin/sh
+# Report the system libraries Testament needs that this computer is missing or has too old.
+# Read-only: it runs ldd on the Testament binary and prints package names to install.
+here=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)
+binary="$here/testament"
+manifest="$here/../DEPENDENCIES-MANIFEST.txt"
+[ -x "$binary" ] || { echo "Testament binary not found next to this script." >&2; exit 2; }
+command -v ldd >/dev/null 2>&1 || { echo "ldd is not available; cannot check." >&2; exit 2; }
+status=0
+missing=$(ldd "$binary" 2>/dev/null | awk '/not found/ {print $1}')
+if [ -n "$missing" ]; then
+    status=1
+    echo "Missing libraries:"
+    for lib in $missing; do
+        package=""
+        [ -f "$manifest" ] && package=$(awk -v lib="$lib" '$1 == lib {print $2; exit}' "$manifest")
+        echo "  $lib${package:+  (Arch/CachyOS package: $package)}"
+    done
+fi
+# Qt must not be older than the version the build used.
+minimum_qt=6.12.1
+if [ -f "$here/qt-minimum" ]; then
+    minimum_qt=$(tr -d '[:space:]' < "$here/qt-minimum")
+fi
+qtcore=$(ldd "$binary" 2>/dev/null | awk '$1 == "libQt6Core.so.6" && $3 != "not" {print $3}')
+if [ -n "$qtcore" ]; then
+    qt_version=$(readlink -f "$qtcore" | sed -n 's/.*libQt6Core\.so\.\([0-9.]*\)$/\1/p')
+    if [ -n "$qt_version" ] && [ "$(printf '%s\n%s\n' "$minimum_qt" "$qt_version" | sort -V | head -1)" != "$minimum_qt" ]; then
+        status=1
+        echo "Qt $qt_version is installed; Testament needs Qt $minimum_qt or newer (upgrade qt6-base)."
+    fi
+fi
+# Symbols the installed libraries do not provide usually mean a library is older than the build.
+undefined=$(LC_ALL=C ldd -r "$binary" 2>&1 | grep -c "undefined symbol")
+if [ -z "$missing" ] && [ "$undefined" -gt 0 ]; then
+    status=1
+    echo "Some installed libraries are older than the ones Testament was built with ($undefined missing symbols)."
+    LC_ALL=C ldd -r "$binary" 2>&1 | grep "undefined symbol" | head -5 | sed 's/^/  /'
+fi
+if [ "$status" -eq 0 ]; then
+    echo "All required libraries are present."
+else
+    echo
+    echo "See DEPENDENCIES.md for the install command for your system. Nothing was changed."
+fi
+exit $status

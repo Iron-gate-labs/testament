@@ -1,0 +1,16 @@
+<RCC>
+  <qresource prefix="/testament-cathedral">
+    <file>illuminated.qss</file>
+    <file>art/header-golgotha.jpg</file>
+    <file>art/header-city.jpg</file>
+    <file>art/stained-glass-rail.jpg</file>
+    <file>art/study-scriptorium.jpg</file>
+    <file>art/research-scriptory.jpg</file>
+    <file>art/scripture-desk.jpg</file>
+    <file>art/cloister-lectern.jpg</file>
+    <file>art/wood.png</file>
+    <file>art/leather.png</file>
+    <file>art/parchment.png</file>
+    <file>art/gilt-frame.png</file>
+  </qresource>
+</RCC>

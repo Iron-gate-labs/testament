@@ -1,0 +1,5 @@
+<RCC>
+  <qresource prefix="/testament-scripture">
+    <file>words-of-jesus.json</file>
+  </qresource>
+</RCC>

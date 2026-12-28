@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Testament
+Comment=Local Scripture reading and study
+Exec=testament
+Icon=org.irongatelabs.Testament
+Categories=Education;
+Terminal=false
+StartupNotify=true

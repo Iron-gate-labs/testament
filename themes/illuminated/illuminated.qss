@@ -1,0 +1,172 @@
+/* Cathedral overrides retain the Modern widgets and geometry. */
+QMainWindow, QDialog {
+    background: #24150d;
+    background-image: url(:/testament-cathedral/art/wood.png);
+}
+QWidget { color: #f8e8c6; font-family: "DejaVu Serif"; }
+QWidget#primaryNavigation, QFrame#woodPanel, QTabWidget::pane {
+    background: #20150f;
+    background-image: url(:/testament-cathedral/art/leather.png);
+    border: 1px solid #a56d31;
+    border-radius: 4px;
+}
+QToolButton, QPushButton, QComboBox, QTabBar::tab {
+    font-family: "DejaVu Serif";
+    background: qlineargradient(x1:0,y1:0,x2:0,y2:1,stop:0 #412719,stop:0.38 #271911,stop:1 #1b100a);
+    border: 1px solid #966133;
+    border-radius: 4px;
+    color: #f5dfb6;
+}
+QToolButton:hover, QPushButton:hover, QComboBox:hover, QTabBar::tab:hover {
+    background: #4a2d16;
+    border-color: #d5a65b;
+}
+QToolButton:checked, QPushButton:checked, QTabBar::tab:selected,
+QToolButton#navButton:checked:focus, QToolButton#navButton:checked,
+QTabBar#workspaceRouteTabs::tab:selected {
+    background: qlineargradient(x1:0,y1:0,x2:0,y2:1,stop:0 #7d481a,stop:0.44 #3b200f,stop:1 #704015);
+    border-color: #ffca6f;
+    color: #fff0c6;
+}
+QToolButton:focus, QPushButton:focus, QComboBox:focus,
+QLineEdit:focus, QPlainTextEdit:focus, QAbstractItemView:focus,
+QTabBar#workspaceRouteTabs::tab:selected:focus, QToolButton#navButton:focus {
+    border: 2px solid #ffd272;
+}
+QToolButton:disabled, QPushButton:disabled, QComboBox:disabled, QTabBar::tab:disabled {
+    background: #2b2019;
+    color: #c3ab88;
+    border-color: #68462d;
+}
+QLineEdit, QSpinBox, QDoubleSpinBox, QAbstractItemView, QPlainTextEdit,
+QTextBrowser, QFrame#parchmentFrame {
+    background: #f3ddb4;
+    color: #2f1a10;
+    border: 1px solid #996130;
+    selection-background-color: #9b5c20;
+    selection-color: #fff8dc;
+}
+QAbstractItemView::item:alternate { background: #e9d0a6; }
+QAbstractItemView::item:selected { background: #8b4c16; color: #fff8dc; }
+QTextBrowser#scripturePaper { border: 1px solid #a9783d; }
+QTextBrowser#parchment { background: #f3ddb4; color: #2f1a10; }
+QHeaderView::section {
+    background: #442818;
+    color: #ffebbf;
+    border: 1px solid #9d6832;
+}
+QLabel#panelTitle, QLabel#scriptureStatus { color: #ffd78b; }
+QTabBar#workspaceRouteTabs, QTabBar#workspaceRouteTabs::tab {
+    background: #301d12;
+    color: #f6dfbb;
+    border-color: #8f5c30;
+}
+QScrollArea, QScrollArea > QWidget > QWidget { background: #2a180f; }
+QSplitter::handle, QScrollBar:vertical, QScrollBar:horizontal { background: #301e14; }
+QScrollBar::handle { background: #ad773c; border: 1px solid #e1ab62; border-radius: 3px; }
+QScrollBar::handle:hover { background: #d5a456; }
+QMenu, QStatusBar, QToolTip {
+    background: #2d1b11;
+    color: #ffe9ba;
+    font-family: "DejaVu Serif";
+    border: 1px solid #a37542;
+}
+QMenu::item:selected { background: #754017; }
+QMenu::item:disabled { color: #b49a79; }
+QMenu::separator { height: 1px; background: #91602d; margin: 3px 7px; }
+QPushButton#modernWordmark { color: #ffdc92; font-family: "DejaVu Serif"; }
+QLabel#wordsHeading, QLabel#wordsCross, QLabel#wordsAttribution,
+QPushButton#wordsReference, QToolButton#wordsRefresh { color: #653b18; }
+QLabel#wordsQuotation { color: #321a0f; font: italic 17px "DejaVu Serif"; }
+QFrame#wordsSeparator { background: #9b6425; }
+QPushButton#wordsReference:hover, QToolButton#wordsRefresh:hover { background: #dcb777; }
+QProgressBar { color: #29190c; background: #efd4a3; border: 1px solid #966133; text-align:center; }
+QProgressBar::chunk { background: #bd7b2b; }
+QFrame#parchmentFrame QLabel { color: #352013; }
+QFrame#parchmentFrame QLabel#panelTitle { color: #673812; }
+QFrame#parchmentFrame QFrame#woodPanel QLabel { color: #f8e8c6; }
+QFrame#parchmentFrame QFrame#woodPanel QLabel#panelTitle { color: #ffd78b; }
+
+/* Library-carved controls and manuscript surfaces across every workspace. */
+QPushButton, QToolButton, QTabBar::tab {
+    border-image: url(:/testament-library/art/button-normal.png) 12 16 12 16 stretch stretch;
+    border-width: 3px;
+    padding: 1px 6px;
+    min-height: 0;
+    background: transparent;
+    color: #ffebbc;
+}
+QTabBar::tab {
+    border-image: url(:/testament-library/art/tab-normal.png) 12 16 12 16 stretch stretch;
+}
+QPushButton:hover, QToolButton:hover {
+    border-image: url(:/testament-library/art/button-hover.png) 12 16 12 16 stretch stretch;
+}
+QTabBar::tab:hover {
+    border-image: url(:/testament-library/art/tab-hover.png) 12 16 12 16 stretch stretch;
+}
+QPushButton:pressed, QToolButton:pressed {
+    border-image: url(:/testament-library/art/button-pressed.png) 12 16 12 16 stretch stretch;
+}
+QPushButton:checked, QToolButton:checked, QTabBar::tab:selected {
+    border-image: url(:/testament-library/art/button-selected.png) 12 16 12 16 stretch stretch;
+    color: #fff4d2;
+}
+QTabBar::tab:selected {
+    border-image: url(:/testament-library/art/tab-selected.png) 12 16 12 16 stretch stretch;
+}
+QPushButton:focus, QToolButton:focus, QTabBar::tab:focus {
+    border-image: url(:/testament-library/art/button-focus.png) 12 16 12 16 stretch stretch;
+}
+QPushButton:disabled, QToolButton:disabled, QTabBar::tab:disabled {
+    border-image: url(:/testament-library/art/button-disabled.png) 12 16 12 16 stretch stretch;
+    color: #c3ab88;
+}
+QToolButton#navButton {
+    border-image: none;
+    border: none;
+    padding: 0;
+    background: transparent;
+}
+QFrame#parchmentFrame, QTextBrowser#parchment, QTextBrowser#scripturePaper {
+    background-color: #ebcf9c;
+    background-image: url(:/testament-library/art/vellum.jpg);
+    border: 2px solid #c4934e;
+    color: #2f1a10;
+}
+QFrame#woodPanel, QTabWidget::pane, QWidget#primaryNavigation {
+    background-color: #24150c;
+    background-image: url(:/testament-library/art/leather.jpg);
+    border: 2px solid #c4934e;
+}
+QMenuBar, QToolBar {
+    background: #2a180f;
+    color: #f8e8c6;
+    border: 1px solid #a56d31;
+    spacing: 4px;
+    font-family: "DejaVu Serif";
+}
+QMenuBar::item:selected, QToolBar QToolButton:hover { background: #754017; }
+QMenu {
+    background: #2d1b11;
+    background-image: url(:/testament-library/art/leather.jpg);
+    border: 2px solid #c4934e;
+    padding: 4px;
+}
+QDialog {
+    background-color: #24150d;
+    background-image: url(:/testament-cathedral/art/wood.png);
+}
+QComboBox, QSpinBox, QDoubleSpinBox {
+    background: #f3ddb4;
+    color: #2f1a10;
+    border: 1px solid #c4934e;
+    padding: 2px 6px;
+}
+QHeaderView::section {
+    background: #442818;
+    background-image: url(:/testament-library/art/leather.jpg);
+    color: #ffebbf;
+    border: 1px solid #c4934e;
+    padding: 3px;
+}

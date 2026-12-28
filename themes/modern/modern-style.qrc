@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/testament-artwork">
+    <file>modern.qss</file>
+    <file>fonts/TestamentEditorialMarks.ttf</file>
+  </qresource>
+</RCC>

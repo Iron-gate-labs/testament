@@ -1,0 +1,23 @@
+<RCC>
+  <qresource prefix="/testament-library">
+    <file>art/architecture.jpg</file>
+    <file>art/leather.jpg</file>
+    <file>art/vellum.jpg</file>
+    <file>art/frame.png</file>
+    <file>art/cover.jpg</file>
+    <file>art/icons.png</file>
+    <file>art/button-disabled.png</file>
+    <file>art/button-focus.png</file>
+    <file>art/button-hover.png</file>
+    <file>art/button-normal.png</file>
+    <file>art/button-pressed.png</file>
+    <file>art/button-selected.png</file>
+    <file>art/panorama.png</file>
+    <file>art/rail.png</file>
+    <file>art/tab-disabled.png</file>
+    <file>art/tab-focus.png</file>
+    <file>art/tab-hover.png</file>
+    <file>art/tab-normal.png</file>
+    <file>art/tab-selected.png</file>
+  </qresource>
+</RCC>

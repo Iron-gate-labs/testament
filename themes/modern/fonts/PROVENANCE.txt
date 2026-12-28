@@ -1,0 +1,6 @@
+Testament Editorial Marks is a renamed subset of Noto Serif Regular 2.015.
+Source is the existing local noto-fonts 1:2026.11.01-1 package. License follows the original font name table (SIL OFL 1.1).
+Only U+2E00, U+2E02, and U+2E03 are retained. Application-local registration requires no font installation.
+The source and derived font SHA-256 follow.
+19e72cd8d595fae5bd74a5206f5d938512e1183d4fed7abb1ec1be1d7efa5f88  /usr/share/fonts/noto/NotoSerif-Regular.ttf
+a19a33383d7c59cd20f3114cc5eca18dc78ac1fb84989fd97cc07e72bf9edec0  themes/modern/fonts/TestamentEditorialMarks.ttf

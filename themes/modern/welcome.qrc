@@ -1,0 +1,18 @@
+<RCC>
+  <qresource prefix="/testament-artwork">
+    <file>welcome/welcome_640x360.png</file>
+    <file>welcome/companions.json</file>
+    <file>welcome/welcome_1280x720.png</file>
+    <file>welcome/welcome_1920x1080.png</file>
+    <file>welcome/courtyard-devotional.png</file>
+    <file>welcome/courtyard-title.png</file>
+    <file>welcome/courtyard-foreground.png</file>
+    <file>welcome/companions/david.png</file>
+    <file>welcome/companions/frame-counts.json</file>
+    <file>welcome/companions/moses.png</file>
+    <file>welcome/companions/paul.png</file>
+    <file>welcome/companions/peter.png</file>
+    <file>welcome/scenery/birds.png</file>
+    <file>welcome/scenery/leaves.png</file>
+  </qresource>
+</RCC>

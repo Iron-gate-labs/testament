@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "edition": "engwebp",
+  "genealogies": [
+    {
+      "id": "ruth4",
+      "title": "Ruth 4 • Perez to David",
+      "book": "RUT",
+      "chapter": 4,
+      "edges": [
+        ["perez", "Perez", "hezron", "Hezron", "18"],
+        ["hezron", "Hezron", "ram", "Ram", "19"],
+        ["ram", "Ram", "amminadab", "Amminadab", "19"],
+        ["amminadab", "Amminadab", "nahshon", "Nahshon", "20"],
+        ["nahshon", "Nahshon", "salmon", "Salmon", "20"],
+        ["salmon", "Salmon", "boaz", "Boaz", "21"],
+        ["boaz", "Boaz", "obed", "Obed", "21"],
+        ["obed", "Obed", "jesse", "Jesse", "22"],
+        ["jesse", "Jesse", "david", "David", "22"]
+      ]
+    },
+    {
+      "id": "matthew1-excerpt",
+      "title": "Matthew 1 • Abraham to Jesse (excerpt)",
+      "book": "MAT",
+      "chapter": 1,
+      "edges": [
+        ["abraham", "Abraham", "isaac", "Isaac", "2"],
+        ["isaac", "Isaac", "jacob", "Jacob", "2"],
+        ["jacob", "Jacob", "judah", "Judah", "2"],
+        ["judah", "Judah", "perez", "Perez", "3"],
+        ["judah", "Judah", "zerah", "Zerah", "3"],
+        ["perez", "Perez", "hezron", "Hezron", "3"],
+        ["hezron", "Hezron", "ram", "Ram", "3"],
+        ["ram", "Ram", "amminadab", "Amminadab", "4"],
+        ["amminadab", "Amminadab", "nahshon", "Nahshon", "4"],
+        ["nahshon", "Nahshon", "salmon", "Salmon", "4"],
+        ["salmon", "Salmon", "boaz", "Boaz", "5"],
+        ["boaz", "Boaz", "obed", "Obed", "5"],
+        ["obed", "Obed", "jesse", "Jesse", "5"]
+      ]
+    }
+  ],
+  "chronicles": [
+    {"id":"act1-wait","era":"Apostolic period","title":"Waiting in Jerusalem","book":"ACT","chapter":1,"first":"4","last":"5"},
+    {"id":"act1-ascension","era":"Apostolic period","title":"The ascent and return to Jerusalem","book":"ACT","chapter":1,"first":"9","last":"12"},
+    {"id":"act1-matthias","era":"Apostolic period","title":"Matthias chosen","book":"ACT","chapter":1,"first":"23","last":"26"},
+    {"id":"act2-pentecost","era":"Apostolic period","title":"Pentecost","book":"ACT","chapter":2,"first":"1","last":"4"},
+    {"id":"act6-seven","era":"Apostolic period","title":"The seven chosen","book":"ACT","chapter":6,"first":"1","last":"6"},
+    {"id":"act7-stephen","era":"Apostolic period","title":"Stephen’s death","book":"ACT","chapter":7,"first":"54","last":"60"},
+    {"id":"act8-scattering","era":"Apostolic period","title":"Persecution and scattering","book":"ACT","chapter":8,"first":"1","last":"3"},
+    {"id":"act9-damascus","era":"Apostolic period","title":"Saul on the road to Damascus","book":"ACT","chapter":9,"first":"1","last":"9"}
+  ]
+}

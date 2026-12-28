@@ -1,0 +1,125 @@
+{
+  "format": "testament-resource-approvals",
+  "version": 1,
+  "note": "Only 'approved' and 'verified-default' resources enter a release package. 'held' resources are excluded, and the release tools check every database for them.",
+  "decisions": {
+    "application-license": "GPL-3.0-or-later",
+    "artwork-license": "CC BY-SA 4.0, to the extent that rights exist",
+    "josephus-route": "Project Gutenberg attribution kept and the full Project Gutenberg License shipped",
+    "morphgnt": "Separately licensed CC BY-SA 3.0 data"
+  },
+  "resources": {
+    "scripture:engwebp": {
+      "status": "verified-default",
+      "terms": "Public domain; WEB trademark notice"
+    },
+    "scripture:engwebpb": {
+      "status": "verified-default",
+      "terms": "Public domain; WEB trademark notice"
+    },
+    "scripture:eng-asv": {
+      "status": "verified-default",
+      "terms": "Public domain"
+    },
+    "scripture:engylt": {
+      "status": "verified-default",
+      "terms": "Public domain"
+    },
+    "scripture:engDBY": {
+      "status": "verified-default",
+      "terms": "Public domain"
+    },
+    "scripture:engwebster": {
+      "status": "verified-default",
+      "terms": "Public domain"
+    },
+    "scripture:enggnv": {
+      "status": "verified-default",
+      "terms": "Public domain"
+    },
+    "scripture:fraLSG": {
+      "status": "verified-default",
+      "terms": "Public domain"
+    },
+    "scripture:spaRV1909": {
+      "status": "verified-default",
+      "terms": "Public domain"
+    },
+    "lexicon:strongs-greek": {
+      "status": "verified-default",
+      "terms": "CC0 1.0"
+    },
+    "scripture:sblgnt": {
+      "status": "approved",
+      "terms": "CC BY 4.0 attribution"
+    },
+    "scripture:oshb": {
+      "status": "approved",
+      "terms": "WLC public domain; OSHB annotations CC BY 4.0"
+    },
+    "hebrew:oshb-xml": {
+      "status": "approved",
+      "terms": "WLC public domain; OSHB annotations CC BY 4.0"
+    },
+    "lexicon:strongs-hebrew": {
+      "status": "approved",
+      "terms": "CC BY 4.0 attribution"
+    },
+    "lexicon:step-tbesg": {
+      "status": "approved",
+      "terms": "CC BY 4.0 attribution; changes indicated"
+    },
+    "dataset:openbible": {
+      "status": "approved",
+      "terms": "CC BY 4.0 attribution; adaptation noted"
+    },
+    "reference:henry": {
+      "status": "approved",
+      "terms": "CCEL per-file statement: public domain, may be copied and distributed freely"
+    },
+    "morphology:morphgnt": {
+      "status": "approved",
+      "terms": "CC BY-SA 3.0, separate share-alike data"
+    },
+    "pack:josephus": {
+      "status": "approved",
+      "terms": "Project Gutenberg attribution kept; complete PG License shipped in the pack and beside it; 1.E.1 notice in every text resource; original plain text included (1.E.6); distributed free of charge"
+    },
+    "maps:loc": {
+      "status": "held",
+      "terms": "Library of Congress record confirmation outstanding"
+    },
+    "lexicon:step-tbesh": {
+      "status": "held",
+      "terms": "Online Bible permission"
+    },
+    "reference:easton": {
+      "status": "held",
+      "terms": "CCEL edition claim unresolved"
+    },
+    "reference:smith": {
+      "status": "held",
+      "terms": "CCEL edition claim unresolved"
+    },
+    "reference:wesley": {
+      "status": "held",
+      "terms": "CCEL edition claim unresolved"
+    },
+    "reference:henry-concise": {
+      "status": "held",
+      "terms": "Source statement not confirmed per file"
+    },
+    "reference:jfb": {
+      "status": "held",
+      "terms": "Not referenced by the application; rights unresolved"
+    },
+    "glossary:web": {
+      "status": "approved",
+      "terms": "Public domain (WEB); shipped as the reviewed local source for offline installation through Library"
+    },
+    "versification:maps": {
+      "status": "approved",
+      "terms": "Project map (joel-v1) and OSHB VerseMap (CC BY 4.0 attribution)"
+    }
+  }
+}

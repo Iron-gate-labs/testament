@@ -1,0 +1,25 @@
+build/
+build-*/
+stage-*/
+*.user
+CMakeCache.txt
+CMakeFiles/
+compile_commands.json
+*.sqlite-journal
+*.log
+.cache/
+dist/
+__pycache__/
+*.pyc
+tests/toolchain/testament-test
+# Built by tools/content/build-content.py
+/data/
+# Large pinned source files: see resources/SOURCES.tsv and tools/content/README.md
+/resources/sources/*/*_vpl.zip
+/resources/sources/ccel/
+/resources/sources/oshb/*.xml
+/resources/sources/strongs/*.xml
+/resources/sources/step/TBESG.tsv
+/resources/sources/gutenberg/2848.txt
+/resources/sources/openbible/cross-references.zip
+/resources/sources/sblgnt/*.tar.gz

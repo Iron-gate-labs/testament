@@ -1,0 +1,22 @@
+{
+  "frameWidth": 32,
+  "frameHeight": 40,
+  "columns": 4,
+  "rows": 7,
+  "anchor": [16, 38],
+  "clips": {
+    "idle": [0, 2],
+    "walkRight": [1, 4],
+    "walkLeft": [2, 4],
+    "sit": [3, 2],
+    "read": [4, 2],
+    "playLyre": [5, 4],
+    "write": [6, 4]
+  },
+  "companions": [
+    {"id":"david","name":"David","sheet":"david.png","activity":"playLyre","robe":"#655689","passages":[["PSA",23,1,"Psalm 23:1"],["PSA",119,105,"Psalm 119:105"]]},
+    {"id":"moses","name":"Moses","sheet":"moses.png","activity":"idle","robe":"#88623b","passages":[["DEU",6,4,"Deuteronomy 6:4"],["EXO",20,12,"Exodus 20:12"]]},
+    {"id":"paul","name":"Paul","sheet":"paul.png","activity":"write","robe":"#345f70","passages":[["PHP",4,4,"Philippians 4:4"],["ROM",12,12,"Romans 12:12"]]},
+    {"id":"peter","name":"Peter","sheet":"peter.png","activity":"sit","robe":"#726456","passages":[["1PE",5,7,"1 Peter 5:7"],["1PE",4,9,"1 Peter 4:9"]]}
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "resources": [
+    {
+      "id": "openbible-connections", "category": "Cross-references", "name": "OpenBible.info Cross References",
+      "edition": "2026-11-23", "language": "Publisher OSIS reference labels", "publisher": "OpenBible.info",
+      "source": "https://www.openbible.info/labs/cross-references/", "license": "CC BY 4.0",
+      "applicationId": 1414746164, "workspace": "Connections"
+    },
+    {
+      "id": "openbible-atlas", "category": "Geographic datasets", "name": "OpenBible.info Bible Geocoding",
+      "edition": "2007 raw geography snapshot", "language": "English with publisher ESV labels",
+      "publisher": "OpenBible.info", "source": "https://www.openbible.info/geo/data/places.txt", "license": "CC BY 4.0",
+      "applicationId": 1414746165, "workspace": "Atlas"
+    },
+    {
+      "id": "strongs-lexicon", "category": "Lexicons", "name": "Strong’s Hebrew and Greek dictionaries",
+      "edition": "Pinned Open Scriptures and MorphGNT XML revisions", "language": "Hebrew, Aramaic, Greek and English",
+      "publisher": "Open Scriptures Hebrew Bible Project and Ulrik Sandborg-Petersen",
+      "source": "https://github.com/openscriptures/HebrewLexicon\nhttps://github.com/morphgnt/strongs-dictionary-xml",
+      "license": "CC BY 4.0 (Hebrew XML) and CC0 1.0 (Greek XML)",
+      "applicationId": 1414746166, "workspace": "Lexicon"
+    },
+    {
+      "id": "web-lineages-06i",
+      "category": "Genealogies",
+      "name": "World English Bible textual genealogies",
+      "edition": "Testament 06I selection",
+      "language": "English",
+      "publisher": "Testament selection from the World English Bible published by eBible.org",
+      "source": "https://ebible.org/engwebp/",
+      "license": "Public-domain Scripture source. Preserve World English Bible attribution.",
+      "workspace": "Genealogies",
+      "sha256": "17077f5c6b2d45898d891380fe3f05e36c6e5080fdfbd2d710a1620f119cf7a5",
+      "description": "Five distinct accounts with 53 attested relationships. Genesis 11 keeps the two men named Nahor separate. Matthew 1 and Genesis 25 remain excerpts."
+    },
+    {
+      "id": "web-chronicles-06i",
+      "category": "Historical timelines",
+      "name": "World English Bible narrative chronology",
+      "edition": "Testament 06I selection",
+      "language": "English",
+      "publisher": "Testament selection from the World English Bible published by eBible.org",
+      "source": "https://ebible.org/engwebp/",
+      "license": "Public-domain Scripture source. Preserve World English Bible attribution.",
+      "workspace": "Chronicles",
+      "sha256": "17077f5c6b2d45898d891380fe3f05e36c6e5080fdfbd2d710a1620f119cf7a5",
+      "description": "20 selected passages in relative narrative sequence. Calendar dates and competing reconstructions are outside this dataset."
+    }
+  ]
+}

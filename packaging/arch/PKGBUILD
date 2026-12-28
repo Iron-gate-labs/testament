@@ -1,0 +1,29 @@
+# Maintainer: Iron Gate Labs <irongate11@protonmail.com>
+pkgname=testament
+pkgver=1.0.0.beta.6
+pkgrel=1
+pkgdesc="Local-first Bible study and Christian computing environment"
+arch=('x86_64')
+url="https://irongatelabs.net/projects/testament/"
+license=('GPL-3.0-or-later')
+depends=('qt6-base' 'qt6-svg' 'qt6-webengine' 'qxmpp' 'libtorrent-rasterbar' 'libssh' 'libsodium' 'libsecret' 'libarchive' 'curl' 'openssl' 'libvlc' 'vlc-plugins-base')
+options=('!strip')
+source=()
+sha256sums=()
+
+package() {
+  local tree="${TESTAMENT_PACKAGE_TREE:?Set TESTAMENT_PACKAGE_TREE to the assembled release directory}"
+  install -d "$pkgdir/usr/bin" "$pkgdir/usr/lib/testament" "$pkgdir/usr/share"
+  install -Dm755 "$tree/bin/testament" "$pkgdir/usr/lib/testament/testament"
+  install -Dm755 "$tree/bin/testament-check-dependencies" "$pkgdir/usr/lib/testament/testament-check-dependencies"
+  if [ -f "$tree/bin/qt-minimum" ]; then
+    install -Dm644 "$tree/bin/qt-minimum" "$pkgdir/usr/lib/testament/qt-minimum"
+  fi
+  printf '%s\n' '#!/bin/sh' 'exec /usr/lib/testament/testament "$@"' > "$pkgdir/usr/bin/testament"
+  chmod 755 "$pkgdir/usr/bin/testament"
+  cp -a "$tree/share/." "$pkgdir/usr/share/"
+  install -Dm644 "$tree/COPYING" "$pkgdir/usr/share/licenses/$pkgname/COPYING"
+  install -Dm644 "$tree/LICENSE.md" "$pkgdir/usr/share/licenses/$pkgname/LICENSE.md"
+  install -Dm644 "$tree/RELEASE-NOTES.md" "$pkgdir/usr/share/doc/$pkgname/RELEASE-NOTES.md"
+  sed -i 's|^Exec=testament|Exec=/usr/bin/testament|' "$pkgdir/usr/share/applications/org.irongatelabs.Testament.desktop"
+}
