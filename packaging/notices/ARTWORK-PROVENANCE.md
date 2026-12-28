@@ -23,4 +23,4 @@ This record covers every raster image compiled into Testament. Basis of each ent
 | Living Monastery companions, birds and leaves | `modern/welcome/companions/`, `scenery/` | Sprites extracted from one ChatGPT-generated illustrated sheet | Traced |
 | Testament wordmark | `modern/welcome/courtyard-title.png` | Reduced from one ChatGPT-generated wordmark | Traced |
 | Devotional panel | `modern/welcome/courtyard-devotional.png` | Constructed by program for Testament | Recorded |
-| Living Monastery courtyard | `modern/welcome/welcome_*.png`, `courtyard-foreground.png` | ChatGPT-generated scene made for Testament on 2026-11-30, scaled without smoothing; the foreground is cropped from it | Recorded |
+| Living Monastery courtyard | `modern/welcome/welcome_*.png`, `courtyard-foreground.png` | ChatGPT-generated scene made for Testament on 2026-11-30, scaled without smoothing; the foreground is cropped from it | Recorded, and confirmed by Iron Gate Labs on 2026-12-28 |

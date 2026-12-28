@@ -5,6 +5,12 @@ Testament is a local-first Bible study application from Iron Gate Labs. It is a 
 **Version:** 1.0.0-beta.6  
 **License:** GPL-3.0-or-later for the application source. Content, artwork, fonts and libraries keep their own terms. See `LICENSE.md`.
 
+![The Living Monastery welcome](docs/images/home.jpg)
+
+| Scriptures | Atlas | Library |
+| --- | --- | --- |
+| ![Reading Scripture](docs/images/scriptures.jpg) | ![The offline Atlas](docs/images/atlas.jpg) | ![The local Library](docs/images/library.jpg) |
+
 ## What this beta includes
 
 - Scripture reading with translation, book, chapter and verse navigation
@@ -41,6 +47,19 @@ See `packaging/release-docs/INSTALL.md`.
 - Dependencies: `packaging/release-docs/DEPENDENCIES.md`
 - Release notes: `packaging/release-docs/RELEASE-NOTES.md`
 
-## Status
+## Status and known limitations
 
-This is a beta. Testing against public IRC, XMPP, Usenet and mail services is still in progress. Resources whose redistribution terms are still under review are not in this repository or in the packages.
+This is a public beta for Debian 13 and up-to-date Arch Linux, x86_64.
+
+- Installation, start-up and the test suite were checked in clean Debian 13 and Arch Linux systems with a virtual display. Testing on physical desktops is still limited.
+- Audio playback has not been independently tested.
+- Public IRC, XMPP, Usenet, bulletin board and mail services have not been qualified.
+- In the Library, the lower buttons are crowded in a 1440×900 window.
+- Windows and macOS builds are not available.
+- Resources whose redistribution terms are still under review are not in this repository or in the packages.
+
+`packaging/release-docs/RELEASE-NOTES.md` lists the limits of individual features.
+
+## Report a problem
+
+Open an issue at https://github.com/Iron-gate-labs/testament/issues, or write in the Testament forum at https://irongatelabs.net/community/forum/testament/. Say which file you installed, your system, what you did and what happened. Leave out passwords, mail contents and private notes. Report security problems privately, as `SECURITY.md` explains.
